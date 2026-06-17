@@ -1,0 +1,12 @@
+C:\Users\Administrator\Downloads\GameBot-LoL-16062026\obj\x64\Release\LoLBotReader.vbprojResolveAssemblyReference.cache
+C:\Users\Administrator\Downloads\GameBot-LoL-16062026\build\Release\LoLBot.exe
+C:\Users\Administrator\Downloads\GameBot-LoL-16062026\build\Release\OpenCvSharp.Blob.dll
+C:\Users\Administrator\Downloads\GameBot-LoL-16062026\build\Release\OpenCvSharp.dll
+C:\Users\Administrator\Downloads\GameBot-LoL-16062026\build\Release\Tesseract.dll
+C:\Users\Administrator\Downloads\GameBot-LoL-16062026\obj\x64\Release\LoLBot.exe
+D:\Source VBNet_C#\2CongLC- GameAuto\GameBot-LoL-16062026\build\Release\LoLBot.exe
+D:\Source VBNet_C#\2CongLC- GameAuto\GameBot-LoL-16062026\build\Release\OpenCvSharp.Blob.dll
+D:\Source VBNet_C#\2CongLC- GameAuto\GameBot-LoL-16062026\build\Release\OpenCvSharp.dll
+D:\Source VBNet_C#\2CongLC- GameAuto\GameBot-LoL-16062026\build\Release\Tesseract.dll
+D:\Source VBNet_C#\2CongLC- GameAuto\GameBot-LoL-16062026\obj\x64\Release\LoLBotReader.vbprojResolveAssemblyReference.cache
+D:\Source VBNet_C#\2CongLC- GameAuto\GameBot-LoL-16062026\obj\x64\Release\LoLBot.exe
